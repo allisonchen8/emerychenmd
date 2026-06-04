@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Emery L. Chen, M.D. | General Surgery in Palmdale, CA</title>
+  <meta name="description" content="Luxury, patient-focused website for Dr. Emery L. Chen, M.D., general surgeon and co-owner of Elite Robotic Surgery Center in Palmdale, California." />
+
+  <style>
+    :root {
+      --navy: #081b33;
+      --midnight: #102947;
+      --deep-blue: #163d68;
+      --royal-blue: #2f6ea8;
+      --light-blue: #dbeaf7;
+      --sky-blue: #8db9df;
+      --ice-blue: #eef6fc;
+      --white: #ffffff;
+      --muted: #5d7288;
+      --shadow: 0 24px 70px rgba(8, 27, 51, 0.16);
+      --radius: 24px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      background: var(--ice-blue);
+      color: var(--navy);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .top-bar {
+      background: var(--navy);
+      color: rgba(255, 255, 255, 0.84);
+      font-size: 0.88rem;
+      padding: 10px 6%;
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(238, 246, 252, 0.94);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(8, 27, 51, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 6%;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-weight: 900;
+      letter-spacing: -0.04em;
+    }
+
+    .brand-mark {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--navy), var(--deep-blue));
+      color: var(--light-blue);
+      display: grid;
+      place-items: center;
+      font-size: 1.25rem;
+      border: 1px solid rgba(141, 185, 223, 0.55);
+      box-shadow: 0 10px 28px rgba(8, 27, 51, 0.22);
+    }
+
+    .brand small {
+      display: block;
+      font-size: 0.72rem;
+      color: var(--muted);
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      margin-top: -2px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: #25364a;
+    }
+
+    .nav-links a:hover {
+      color: var(--royal-blue);
+    }
+
+    .menu-btn {
+      display: none;
+      border: none;
+      background: var(--navy);
+      color: white;
+      padding: 10px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-weight: 800;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px 22px;
+      border-radius: 999px;
+      font-weight: 900;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: 0.25s ease;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--royal-blue), #6da8d8);
+      color: white;
+      box-shadow: 0 12px 30px rgba(47, 110, 168, 0.32);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 18px 38px rgba(47, 110, 168, 0.42);
+    }
+
+    .btn-outline {
+      border-color: rgba(255, 255, 255, 0.36);
+      color: white;
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .hero {
+      min-height: 88vh;
+      background:
+        radial-gradient(circle at 80% 20%, rgba(109, 168, 216, 0.28), transparent 34%),
+        linear-gradient(135deg, rgba(8, 27, 51, 0.95), rgba(16, 41, 71, 0.92)),
+        url('https://images.unsplash.com/photo-1551190822-a9333d879b1f?auto=format&fit=crop&w=1800&q=80') center/cover;
+      color: white;
+      padding: 110px 6% 80px;
+      display: grid;
+      grid-template-columns: 1.12fr 0.88fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      color: var(--light-blue);
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      font-size: 0.78rem;
+      font-weight: 900;
+      margin-bottom: 18px;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      font-weight: 900;
+      letter-spacing: -0.05em;
+    }
+
+    .hero h1 {
+      font-size: clamp(3rem, 7vw, 6.8rem);
+      line-height: 0.95;
+      max-width: 850px;
+      margin-bottom: 24px;
+    }
+
+    .hero h1 span {
+      color: var(--light-blue);
+    }
+
+    .hero p {
+      font-size: 1.15rem;
+      max-width: 650px;
+      color: rgba(255, 255, 255, 0.84);
+      margin-bottom: 32px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 36px;
+    }
+
+    .trust-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      max-width: 720px;
+    }
+
+    .trust-pill, .hero-card {
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(14px);
+    }
+
+    .trust-pill {
+      border-radius: 18px;
+      padding: 16px;
+    }
+
+    .trust-pill strong {
+      display: block;
+      font-size: 1.25rem;
+      color: var(--light-blue);
+      margin-bottom: 2px;
+    }
+
+    .hero-card {
+      border-radius: 34px;
+      padding: 34px;
+      box-shadow: 0 30px 90px rgba(0, 0, 0, 0.28);
+    }
+
+    .rating {
+      color: var(--light-blue);
+      font-size: 1.4rem;
+      margin-bottom: 20px;
+    }
+
+    .hero-card h3 {
+      font-size: 2rem;
+      line-height: 1.1;
+      margin-bottom: 14px;
+    }
+
+    .doctor-signature {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .avatar {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #ffffff, var(--light-blue));
+      color: var(--navy);
+      display: grid;
+      place-items: center;
+      font-weight: 900;
+    }
+
+    section {
+      padding: 92px 6%;
+    }
+
+    .section-header {
+      max-width: 850px;
+      margin-bottom: 44px;
+    }
+
+    .section-header.center {
+      margin: 0 auto 44px;
+      text-align: center;
+    }
+
+    .section-header h2 {
+      font-size: clamp(2.25rem, 4vw, 4.1rem);
+      line-height: 1;
+      margin-bottom: 18px;
+    }
+
+    .section-header p {
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 36px;
+      align-items: stretch;
+    }
+
+    .profile-card, .content-card, .review-card, .award {
+      background: white;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .profile-visual {
+      height: 390px;
+      background:
+        linear-gradient(rgba(8, 27, 51, 0.05), rgba(8, 27, 51, 0.15)),
+        url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAMCAgMCAgMDAwMEAwMEBQgFBQQEBQoHBwYIDAoMDAsKCwsNDhIQDQ4RDgsLEBYQERMUFRUVDA8XGBYUGBIUFRT/2wBDAQMEBAUEBQkFBQkUDQsNFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBT/wAARCADIAMgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDllhfHJJP1qwp+0wC3nlmSIHKyQt88f0z1Hsf0q89k0e3cjKrcgMMYpTZFhnv/AHvX615d76M6rdURDwrcRBHXVrmSJ+UkUghh+X6Vaj0G9jAKancsfwFTaXfSae7Rsvmwufnhbofceh966eC1jniE9s5lg6HP3kPow/r0NS4juY9tpGoqBjVrgH3FaMGnauuNutXA+hYf1rVgtq3fDWjLq2pfZZZfKBQspC5yQeR19KaV3ZBc56C215Pu67c/i7//ABVX4R4iAGNcmP1d/wD4qvQ0+HsI6Xb590H+NTJ4BUdLs/8Afv8A+vW3sp/0zPmRwKS+JQONYY/Ut/jQbjxNDH5s+uJHCv3nZCfwHPJrpPEUFl4dxH9p+03X/PELjH1OeK4TWvEBkDRsPNkPSNei/wD1qmzTs2FzQ1TVm1FLWSadmWNmXfKQCenWse/ngndVjuI3bcOEcE9auaV8LfEviq1+1ieLToyMxeeCNw/2QASB796tWnwB8QSTg3mr2yxZBOwtIT9AVH86rlk+gropTal4yDt5epxBMnaMngflVWXWfHSDjUYT/wADP/xNepn4czgYFzH+INQSfDm6OcXEP45/wpck/MrmieTTeIvHo6XkLYPaUj/2Wq7+KvHyc+eh+kw/qteqS/DS+PSe3/Nv8Kxte8G3miWhuJmhePIHyMck/Qik4zWrbGmmeeP438fJ/wAtFP8A20T/AOJqtJ8QvHqHll+nmR//ABNdJLBkdMVQmtgM8VF5dx2XYwpPiR47HVM49Hj/AMKrt8UPHMYwYScerx/4VrzW/WqE8HWjml3HZdjOm+LHjhQf9Hyew3R/4VnXHxV8cPjdayDHZXStGeHGaoTR9aXNLuOyMfV/iH4s1a2aC4tLkxNwwjlRcj061xGq2Wt+IbuO3kgewsF5OXB/E88n07d+eBXoMqGqU4KqaV31CxV0e0ttIsLi2icRLsHLHljuHr1NFeK+MfGd/ql/5MKuigkRwKcZ5+85Hb2oroirLUylufUOn6u6RmGZzNbN1VuSn+0prUH7h9jEHjIbsR2NVb2w8PPaXUli93BcQSCLazrJGzHHQjDY564xUlhCb61Fq7bZowWif1HdaylGS0luUmumxZktllUMn5Va0u8m0+ZZImwcYORlWHoR3qhBZTo2CzAg9K04NPlYHHJPr3qE31G0dfp88Gox74B5coGXgJyR7r6j9R+taumXY069t7odInDNj06H9DXBWsr28wBLRyocg5wRXRW2oC8YebN5Ev8Af42t9fQ1XmgPZ7DxFp18AIpst6bTmszxR4rFnA8VowVsfNMf4fp/jXNeG4WtfPuJZvMiWPORyOvrXORR3nj+9uNitBYQvtw38R/r9K2dWTViORXMe5u7nXr7yLENKztgyn+I+3+Jr0zwV8NdJ0UJdajPBe3v3ghYFIz+P3j7mqOneEbjTk227hM9Tt5P41oJouoD/lsP++aiLs7tDep6ALi27Tx/99CjzoD/AMtk/wC+hXBHRNQbjzFJ/wB2qtz4V1iTlJCB9K39tLsRyLueimWH/nqn/fQqNpYf+eqf99CvLZvCWuDpKT+FUpfDmtwgs7cD1FR7d9h8i7nrE11bIMtPGB/vCvMvHWtx6nqAt4XDQQcZB4Zu/wCVc9eaffqDvCtWVKl1ANojQD0FROq5q1ioxS1Jp9vNUZiuKgmnuR1QfnVKa4nxyv61kXcknIrOnK96GlnkcKsZZmOAByTWgdINjbtNeKXkXaWiXlYgTgFz2qoxcnZCukc/Pj069M1nT4z0rsbnwteXEeoOYojJbyK0XnPJbvNH3wrLhRnGGPbriqet+EJrN9TaOG4MVrGs6MhWVChzkFhglhweB3+ldMsLUitUY+3hezZweqXsVjEXkIz2HrXM3Pi0RuVNlMfcEf410PivRY3u4ws+790siyLGVyrZx8rcg8GuXl8NqT/x8N+K1yuLTszdSvsYGu3kOsTQstqYGQEZYDJzj/Cir17oxs3jw/mlvbGKKi9hn0Z4r0OzVZWaS1M13arcJcXkGwrOjZ6jhQACe3QZ9azrK3F3bQ3FswO4CSJ16HIyK7YySXMJBChhwCBjOeOcVBpvg6TStKjRJ3vPJUBnkHzH3r0MVU9o1JKxzU1ZWMuzWO+2nG2U/wAPuOo/Ctqz0/kcVl6fp32zVb0IduxgysOzcD/Gux0OP7YhDrtmjO1x/WuNrU2TKFz4Wj1WHBHlygfLIByK5m9s7nRp/s97GY3x8kn8L/Q16/Y6d04rSvPC1nr1g9peRCSJxwRwyn1B7GjlC545ply8pERmkWEjBCOVyPwr1P4b6LFDpEjRhiGkOcknp/Kq/h74K2OnOxutQub5N2UQhUAX0JHJ+vFek6dpcFhbpBbxLDEowFUYFXGDvdictCkmmDHSub13VW0m7nV5Y4IYwMvJgAZAPJNegLAPSvKvih4ZsvENzfW97As6/KV3DlTsHINbpJGTYDUTchZxcGQA5Vge/tXTx3kssSvsYhgD1Fef+G51lt3jyWeLAJPrjB/lXd6U3m2Keq5FMSJrK/DyPFckR4GVZ8D8M1Hq7Wz2UoEyAkdVOT19KzPEOjJrNs1q67g5GPrmsOw+HbaZdeekTBh9TXPK9zVbGe0012kcos5Ps7S+UZCpwM8Dn1qvf6PjPy11qWzwkRv8qg7tpJwD649arXwt1U7plH/AW/wo5b7Bex57d6Xtz8tZNzp+M8V3dzbpMm+Mh1PdTkVh3tpjPFSM4yaKazJmt8LOgJQkZAOK6Dwlp9vrzNJMsEn2yyjlby95SF1Ofvjhnzg5HQ9h0qC6t+vFR6B4gj8PCwimEpe2uZQsghYokTHPRep5xn25zXZhZ8krnPWTcdDobwS3BTyTLI1xF5UvlSgt8vTOcAdOnHTjriktbb90GlTIuLdozK8WFyBgKpXuMdff60+y8eabNbRYuIV23pjWOQ4kl3f7JAPUj1ziuJ+IXxGbQbqXT7S1km1KCfNuixHymVsE8jGSBz6ZODXrX11OLl9otTkvEVitxZ6dMjSMDCYAZLnzt3lsVGOOOPp2yK52PSLi5uY4IoHkmkbaiKuSx9qtaX4evZL6bUtWmZXmma4W0VyyozdcZ6ccYGBWHB4xv9O+OGk20Uki2wgdI4YyBlnZVJ9M4J57V5tWjzzXKdsJ8qsz0Gz+FMFn5M3iK8W1LH93ZQENK59M9B+v4UV1mlaedQhvXnc3DR3QZ4o2Myr3AdiNx+9+AHYUVSwsbamU8RKLskaPhqeW5sY3uCokdhwoP612klwdM0i8uhH5hiTdt9axLC1jt2WOeIloz0zjBFdRaalFEpHkNg/7f/1q5pxcnobxdjznw54g0+2lnEjF5ZJN5ZCMAHPX8c/nXaeG5re71W4aGQEOgIXv71pT2ulakd1zpcUpPdgrH9VqbSNJ0XSLhp7Sxe3kZdpKNxj0x0FZuD3L5kdFZw4xxWzap0rHh1O0QcpNx/sr/jWhBrVkoBzN/wB8D/GmotBzI3YFq5GtcY2vXqTfJNGyHp+6x/Mmlg8Wail/bRHyXSWVUIKYOCQOCDV7E3udyorzrxiAdXvP+A/+givSFFeVfEW6v9O1e5ePSbu5gfBWWFAyn5R33cfjVbiZyHhycDVbqHP8TL/I/wBa0b/4p6L4PV1v5JBFyxmVD5YIOCM+vHSuI/te90FtX1280+5trGBBL5jQttU4I5IyO61826DDrvja9lu5Ukh0tJCP7RubnyYkfr97ksfZQT7V6OFw8at3PZHFXrSp2UNz33xX+1do9yqQ6PaXDIWw93JhVA9lPJ/HH41n2v7TMcMeZNLkijHJuDLtB/A4P5Zry/VtF8N2BjN5qtxfz5OJ7Wyj3jPqzsrMBzjIB5rGlsfDu4vb65M10R+7W+s8AH3KO4H416qwtFK3L+ZwOvUbvc+lND/aL8LazapI+sTWMvOYp1fj8QCK6+31qy8RaYl7YXkd7A3HmxNuGfQ+h9jXwrr+i3+hyfbJVmuYJG2/boZA8B9lIyM+3Uegr2v9mzxg8E2p6Je3AMNwq3FqzsBucfK49yQVOPRc159fCQjFyh0OulXk5KMj6EtIQ1iD/tGsu+t+vFb2lAS6WjLyCzfzqnewdeK8Ge7PWWxyF3b9eKxruDrXU3AILDy4z2BYH+hqq9patGfPVmf0hGwfmS38qpUmxc6RyEekT6pP5EEJlY9RjgD1PpWT4/8AFFh4Raysr0rGsMPlx3iQMYQcDKlgMDnueK9KbVILa0NrbWEccJBD7nJL8fxEYNZVzetIioYoWVIvJUSJ5mE/u/Pn0Fb04qGrZlKXNokfIvij4x3iavHpNrY298krRlr5pZDKWYKT5exggAzjlWzj8B2Gn+BNQ8Q+LNJ1ibzbcWsLl5JYSyvkbQpzj1z+Fe4JaQWZJt7eG2P/AEwiWP8A9BAqCdi3ViT7muyriHUtZWsZxjbcLjWXt4r5RaxNFcbcIcKU2gAcqAT070Vx/wATLySy8LTFJWt1lkihknTrGjOFZs9uCee1FZRqVOkhtI9cXWILW2e4uGPlpgl1G7gnjp9f1q5D4v0oAbrhlz6xt/hXk/we+LWjeKZzpVteLLf2i70Rwf3sYxkrnqATjnB9q+jLVrO7gil+zRSK65+ZAcH0rm51HSSNOW+xzMHi7SAAPtij6qf8Kvw+K9IbH+nwj6nFR+INb0bR7hYpNHtrhyu5v3ajb6dqyo/F3hmY4fw5Afoif4VHt6a0K9nM6VfEelSoQNRt+R/z1Aq5FrmmsBi/tj/21X/GuZi1fwjP97w6o/3QB/I1bSDwVdqQdAkBP92Rh/JqarU3ohOnJHT291DdNmCaOUDqY2DY/KnRD/ibWH/XxH/6EKyPB+jWuhacttGX4JZjxkk/WtqJok1Sybc3yzIcFR/eHvWk1ZtERd9T0mdtttKfRD/KvGtWhilhYSRq+R1YZNeu3lzGtpMC6g7G6sPSvKdSjBiYe1KGpUjxf4lWVha+G7qeeOVkdxEYYpCgkBYcHH059s45rzux0K98TQxMNtjZKmIUiT5VT0RARhffv15zmu1/aE1CLw/4R0oXiPHYXOpxG8ughZYIFDMdwAJ+bbt/GvAvHniWTXdUimOo32k6OYlkRlkWHzAwyCqswPT1561tUxdSjH2dHRvd/wCRvhsHSrN1a2qW0dvm/I9Qi+H2mo7C6aachWbDyYz9CuK56/8AAWm3Dt9ljuISvLMkm4f+PZrhPDfjWDQWWL/hIHurAnYs122VTI6b8lR9M1W1vxbJ4mZ/s+vy2Fgp2ma3bYrH0DEqD9M15ftsW5fxZet2fTeywCpX9lG/bS521tomr+HVklhzPbOuHj2ZDqP7yHII/P8ADqOj+C8lkfiXpzwACGZZVMEmG8mTYzAoe4ODg9RyD2J8T0jxDfeH9TVrfVbnUrFxlm8xZNwHXhWPI9ua9J+C2pWXiL4z6YukTie1eE3u4KyBCoIkUZAPJCnH+0a9bD4urO9Os76PX/M+WxmEoxtVoK2usb3+aPtnSU/4lSf7zfzNVbxAc1Faa4bKzWE20cgUt8xZgTyfesPxX4whsNNd3tnh3EJ5ke5wue5AHA964pQd7iUlsTvYy3EUstuguQgLHymDf1rhr7xrDHPJDHbO80YJZCcEAdc1j+M/Es+i28dtYXDxTucbo2645Y+/YU64mC3UWp648VvPNAUnkI2rkjHI6Zxj8a6YtKN2jFrWyNxrLxVftdrBpUNubVFkl8+QZUNyOh9OaD8OvGV7K8c2q2NhtkWMrGhZuRkEZXn8/X0qhF8VLDTY2hhuLKSFLBLWG3s7gRb5FOQzDIHP445x1NdbcfEu1uLDUphMzXMVpBNtuI9skkgIDRx4xk9fu9C2RxXRH2co8xEoyRyF98IdQT7Ml/4svDPLOYXgtlCYGM5B3en865bwh4DuLfU5buWe4kliaSB/PnEiqQ2CAQOTx1rpdd17UPGF5Lboslpp1zOk0dq3+v3j+84Jxz2B7da7K00mHSbKK1hUKEXnA6nufzrmnJN2iXGLS1OL13wcurabPazGOaGVCjxuMBge1FbPjDU4tH0aeWSRYgw272OMA9T/AJ74orPXoXofHngjTV8Ha7baxATcajY7ttvYDckIIw3mPn5ztJ+XJJPHy5r7X+Gnjy117QBeB12hCXRWyFcDJAPcEYIPcEHvXy54Dht83FpE22GdfOgUqATyQwJ/vKcgj1B9K6L4eateeCfGiWKQS3On3x2PbxoXIHqFHXYTyP7jekdOa5kNOzPZdfvmunnuHcNJIScA1nafbO2Dg81wHxN1rRvh7qcVrqUk8Md0GktysbPuUHnoO2cfhXFH4r+FnYY1G5X6Qv8A/E15ns5PodXOj6WsbFzjg10Wm2LB0ypxkV8p2/xS8Pn/AFer3YPp5L//ABNdl4I8WDWdZ09rPULuaD7XCjnYwA3OAAcjvV06UnJKxM5pRbPqW0YJI9c34z8VwaFbhpedzBFAOMsTgfqa3kJV3rxf423bedpcYJwb2HI/4GK9acbyZwxfupnT6F42+361ZWxtNnmyqhbzCTyfpXo1/wCW4cbW4HXdXz94agnuPHGgvHcvFElypeJcfPz3OM19AzjJk+hpqPu3C+tj5s+L9jL4g+IkenX11MdKuYvJazJzFIPLlO5lPHBxg46gelcnb2Ojz6Hb6fP5NtqEUeJBFIBJuXhueoUkEjsRjFes/FrS4pNNm1dYwbyxDhX3YwrcHjHPOPzNfL3iPxnqd/btY2x/dysVdyMqMda8WtTftWmfZYStTlQjNbpWfyOrsfD+m6l4i0zTbELLBHcC4vJPN8xuMhF3DockHjsPpnCtNF02XVtU07UTFasJ3mtJ3CElGPK4YEE57dTn61m23iLXvDelw2+nwxS2kIYrKBhyW6k468msjUNf8SapabbtYLWKKQTrMAd+R71ChK++h0TlTUdtfTT+v1O7l0rw5pNrcPCqT6gYysbyKkbM+MKqqoGecduOpwMmsHWtNk8FXekDQbk2F41s0X2iABWcKVPJHOeahj+I2pXNjDDch3xxuPSu10y0tdXg029nZVktXMis5ABOR8pz2yoP4e9JKUZW7mM5UV73ReVv6bPonTPFi22j2cd7DOboQp5zFer4G4/nmqfie6tb23WW5TEFqyzqG4KyD5gePTH9O9cn4T16/wBb1MtLeJNFCu9lRVOT0Azj15/Cs74o+KV02yMXmDduAGONzk8fyz/wH3r01NyVmj5OSSdzH+Hd/N46+Jmppdabc2trprqweQDZKMnAHpyCTgnOOetdf8ZFA0KTHUyL/OvLNHluNPt/MguPKeQfNtm2n8abqF5fXybJrtpkzna1wSM/lVTqrlcRRg78xy9yGBOOtejfD3xidRgGnXb5uYR8jN1df8RXD3Onuefl/wC/v/2NP0DR7y78Q6fDZBvtMkwClGzgDkk8dMZrj3OhntaeNdO8G30FxewT3M0gIgSJflDdyzdvbqT2rT1H4smyiW4utFuoYmPWQMv5ErjPscVUm8M2F1q0LRys8lq0cjlhkblJK+3qfyqH4ieKrTSNEfYA90+UhVx0PdvfH88V1QVlY55as8o+PfxiNzqFhZW+nXxsEj8y4dVG6Nj6jkZHp9aK4tRHe+ZeEyPNOvlFZuN59QM0VvZGZt3LtBex39mvlNNLvCD/AJZXIHzJ9JAOPcY/iNdXc3jX9rY61pUvkX8LrPC45Mcinv6jkgjuCR3rE1nSZr23nkto3KOmZlTrheQw9CuM5rJ0q2eG5t726vLzzwXP9k2wwk5ZQA5B4Cn72Scc4H3eSz6gdv8AFXWYviV4Ch1aa2W3vNNk3nJ+YbiEkQn1B4P+6p/irxm0sHkGdgUep4r1vwXZ6J4t07VbLxFbXtu0kwn+z6dcKpwMAli6nJG1ckAdBXRRfDD4eZjO3xICpyP9MhOf/IdS4dh81tzx/StCub+8htbWMT3EriNEQgkseg/Wu9+FvhLULr4k6TYRovnQXcc06GUbVWNgzZ5wSMHHvXo1v4Y8EooCt4iVlKsrrPAGUgggg7Pauw+FHhPwlpnimG60dtXN8IpAPtskTJgjnO1Qc0Uqfvxv3InP3WepTxsrtsTcD33Af1rw349aVqkdvaXlrDC8kUomRJJBhtpBPf8ASvdSOK8z+M8XmWmnr6mT/wBlrpd5O5GkVY8i/Z81/X/G/jK2kvbO00+KxQ3MyfPvOG27R26mvqGQzOXKFAD2bNeO/AHSEtdQ1VkXDCE5P1kr2NDwaJbJIFu2ec6xp76xbalpF4PKllR49x6EEHa49uh/CvlTVdOjtr270q/gMM8chSVRwQehx/jX23rGkpqcf3vKnUHZKvVf/rV8gfGCNbXXl1e0lEtzBPJa3SEHBZGK9xznBH4VxYmjzR5luj18uxPs58j2Z5nDolroVxcW95I8sOSY2k3FjzxyGGKyZtHs9W1dEjmlW1XLuqZXj0yWJNegv4x8OavAq31tEMABllHzLj0+tYWq+ONA0dHGk2aNNxtwPlBHQn1rgjKo+jufQVI4ZRvdW+f5Eet3Fpp6W1lGhV4xuYH7wJ6A1oeNvCOoTeCdBmSM7pz5x3HAVWLBf0XP41wGn3E2sawskzM8k0mST1JJr3DXfEk/iTxboPhKzhH7hYLeVFYFSu3IkHcYVjkdtp69a66FFufKt7X/AMzwsZWc4OaXu3t/kdZ8DNA/4Qv4aR3NzF5V3dvJM7H7xGSE/wDHRkf7wrhPHPi3wt4n0G81ZdZkW606V0MKAHe+5V+VTjcPugMDjB5rrf2gvGJ8N+HIdE0ri+vNtlaRoeR0GR9BjnsStcp4O+CNprmjWluNQtbT7LGYmaSHeZGYqXY8jg/MB6Z9quTjTXNN2PNSctEed+F7ayvvGshkmj1q1vIWJmZMhH6gEHpwAPxFdJqXwystVnFtpNjImohgxKOwRVB5zk456VqeIP2W7TS5Vez8Ti11C7mEVioQhPNCs+GbcWAO08jOOOtevaF4Jv7HQrKK/wBYF1qccG2e5OPnc9fTgdBxzxnmueeYYOm7VJ2foxvDYmSvTjc8Kvvg+9zoeo3aM8N/aSxxeWHO1yVJJIz7DpXsfw20CP4ZfD1Nb1lPs919kMgRx88UWMk47FvT6V2nh3wlDEmxpRJax3CXdwzDg7IyAv5kGpri4bX9YIYZjY8g9kHb/PrW1KrCvBVIbPYlwnTbjPcyPButXNz4Ht9Y1S1GmT3qtdSRu2fLQklSx7fIF+g47V80/F251zxN4gXV7e8ni0oRqbJ7csVXjJLKOec9skDgivb/AIu+J/tlxH4btD8jASXu3tHn5Yv+BYyf9kEfxCvM76N9PjvL1pN8rsIo4lXKuM4VNp4JJPX15rqppPVkSdjhvAeq3fiXxBBpeoxxyPArXAvI2yoUHljjj+XpiivRZPCy6V4RvtWhghtr2cxQ3EkCkeYc8gZJOB+tFcNfEunPlij0MPhlWjzOVjuLWN7a3FpO5Bi+Q/LtYkevvWerLZ3uxYiLUHaJCuAucnaD9ckD6+1fTlhKvmPCwBZeVyOorzn453Ag8MXzgD5ZIuK651n8LRwxhrdHj91aXWl6/Ff6fs3BTI8bfxgdR75Hb2rornVY45IZLSOSa2uU82Irzt9VPuDx+XrXPabPJc2piLDz7c5ibdlnQdCfp0P0rkPiQbOfRTbmdopfnvLSNMgqygedH7Aj5v8AgNUm7aA0m9T1aLVLgrkWF03QfKmetd/8FdQkbx1HaS2lzbutrI586MqOg718P+HbnX44d8FtdzgtjcGYV9B/sia5e3Xxeube5+0qI9OnYrLIWUHcg9fenSlL2iTsKpT9x6H2QozXnvxciyumj/rp/wCy16Jb84rwH9p/4s2PhQQ6bYyx3GtxxOWj6i33AbS3v3A/P37adOVSXLE5pyUVdmr8OPF+g+A7PxDqOv6lBp0AhXYJW+eQ724RerH6Vka3+194Q022ka0tL+9mHJR0WJR6AnJOT6AE18fX2u3mqKjT3LSzOTIZZDuKgk/Nz3xUMKIhWRxkrzGjchP9o+rGvWhgqdlfU5XWke2eMP2o/FniJfPsgnhfTl5SCEh7ibjq7kfKvfAAP6V5tofiWbxFZ6yL+Z7jUb6WO43SEk4+cn9XBPua4fVtTe7jf5jtk/dpz1BOCfx/pXW/Cayh1Dxe8c33DayYwOh3JXFmChDDTUFtb8z0cuUpYqF+v+RT1Dww80pBkT+tZd14NuoTlHR19jXp/i1dK8KxvNPcb8fdVhnJ9AO9eL+IPFl3rUjqrGG2J4jXjI98V83h41K2sdj6LGexw2k9ZdhLjUv7Ndre0kVrhvlaZTwg9j61b0HVbvR7+K8guJI7lHDrMrEOG9Qevc/nWBbRbGHdup9q0IshgFHzn17Cvo8NRVPXqfMVqrqeh6TbeID4u8UW+r6xeNcXdvAYYVZQEDE8tx3wSOnp6CofGPjF9G8QrDEEJaNe757+hrjLKVyf3JCqPvSf3vpXQQiz1SQPcqHu402JKeSMdN3tU4jBKr78Pu/yIp4h0/dkK/j+9R4pRHDJJCT5bs7EpkYOMn0oHxX1WSbZtEhPOBK/9DWB4itrGyuzGIXiGdxx3yT0/CjSNFa/uroWCrJMqebEH4OByf614UqFJ/HBfcd6qzWzPtLwpI2i/D/TLCR831xGLi6IJIDNztBPPHA/D3pur+IYPBfhe71e4G+aT93BEDhpGPAUfU8frXGfCb4xad48kt9F1Kwaz1Fcovl5aOTC5yD1HAJwfTqaT4i6vb6vcRFYw1tYlvL3MRjgrke5BPP+1XWqMUlGD0MHNu7kcLoU0urXNzqNxN580zs7Sj/lo54Zh/sjAVfYD0qjrGrw2wuNVnz9gscrEFGd8mdpb8Cdg/4F7VLbWsaaS/8AZguo1uLhjM8zf6ndlmKjp7LjjJHvXcN4C0fxD4AutGa+WylneMNJCnmGIIQwjx2PrzVSlGFlIIpy2PNdF8W2XiLwtqUiaKLW6kKrNcfa3feVZPm2ngZ3dBRWzqPw/wBI8BeD7uOz1xdRuHl2sjJtYfMueMnkbRRXh4pqVVuD0PfwUXGl7yPo3wt4x/tTTre8OIpouGRjwQODgnqPf0PPIOMH473Sz+GJ2UkiSeLGP9015dpWoXVq8MkGbmIrzDk7UB65+v6EV1HjjWPN8B43mQxXESFjtOCQ4wfcYr1asLx5jxISs7HiWpaxe6J41W8tG+ZIQrRtna6nOQfrgfpXKfELW7u21ma5sywj1BF/fSIvmKQMNHu2jC+3cY9xXa+LPiJpuhat9kfTY7pxGG80wRP17ZYZrHh8f6fr0i2jaPbyKzDasllBjP8A3zWcZOPQp2bOd0KK51KFJJoXSRThiE2g9OgAr3X9kuCWy+MVwzo8YOkSn5gQP9ZGKmg0/W9L02S5jTSpI4VBMUUEe4e2NlUfAf7Q9h4e8YRHUbLywwNu7pGibMkc5A6cVnh6kZVuaL0R6FbEuWH9k469z6t+K/j+P4dfDzVdX84RXnlGGyBAJadgQnHfB+Y+ymvzp8T63eavdz3d3cyXM9wxaSaVizMx6kk9a9a/aV+LL+OvE40+zmzo2nfJEB0kkP3nP48D2Hua8JvLjzIxg9wMV9dRh7Glruz5mT55eSLtkyoAud2Rlvp2H9alvLlpF8tDgv1Pt/8AXrMgm2luuCefpVhJdpMh+8PmPt6CtozvGxLjZ3Irgh76FF+5H6ewx/PNdH4N8YJ4K1G41D7P9puGgeKKMnC7iRy3sMdv/r1yZfbcqT12c/z/AK1H5wlQkHnHPqK46qhVjKE9mdVKc6M1Ug9UWfEniG98R6jJd303mSseFHCqPQDsKy40JZcDLHoPT3pPvMWbJUfr7VoW0AhQu/32GTjsPQVlCCekVZIc5uTcpO7YsMIjUADLH1/nUjtHGPLGXduceo9SfSjcFDE8Y5b29qqNcFNxUZkbkk9FHaul2ijHVlxryRGCRAM+Og44/pUttPcq+d3Pcgc/QegrJiupjlYsKGPLnv8A41OJRHmNT5sn8Tschf8AE0lO+oONtDoLp11WFI5cNLD86n1GOV/z/WtyC3fQfFml3kVjcWtnOTE9vLCwZVKjOPUAntXGWUskcqOpyqnJVj1/w/Cu5z4TdYJLjXr+OfYGCvdZZCR2ynFcWKjTlaU0/kaU1LaLPTvASR+HtGuNSQiSe8LW1tldrRxjHmEj1L7k9flNVda+03rQRho0t5WYs7NzheS5/wBkc9+1cTYeI9K0O/j0uO9eO1GJDcXLbiQ43FifXsBgdPet7xtrVta+Hr2Mgm7vbfCLniG3AyF/3m4J9q4lywj7psot2TO18PeL9E1e2j0jQtN/tKO32ie9ZwEXO48DqSSvpjipvAthZ2kN89rc3V0lzfvJIt0fullJIUen4CvFfg78QbPwteap/abTKs4RY2hj3Y2luPpzXsXw3nNxo8c7sXaecSFiMZJjz/WvNrTlKXvHpRpckU0eX+INUa5mvi+Fj+1yt05HzkdfoBRVDxXH5+oavGnyqbiYADt85orjpqGvMelN1LR5Ox9GeBfBEurwK217LSD1fGJLn/d9F9/yrO+NdtaaN4ZW0sYUt4W1CP5UHXAbknvXs8cgUADAA6Adq8R+Pcu3RoVJyf7RXkfRq7alSU2rniwionzvqvhs+JvFk0e9kARRkMBXXeG/hguj6tYssk1wvmq7RnGDitDwT4A1XxHqr6raQLNbK3ln94AePY16pN4Xv7MRu9p5cQIDkOP8a8rEYmUZckWbwgt2dHqfh+3n0m58u1iiLAZ2LznHc96+XvF/hJ9F1c3+pgB2kcQ2+PlZVwA2e4zn8RX2Ja2MH2AAKcsABuPOccZrK8WeBNA17widI1SDzwCzpdDiWJzk7lPb6dCOtRgMR9WrqdSN4nWsHPF02qb1PhrUb4u7MT8x7VlmY8v2z09/8mvf/CHwag0HWdT1HUpnvJdJmSe0MZTyZYuTvZWBJbg8AjBXuK4P4/eET4Z8V/bYIDDY6mguEwAF3/xYA6dj+NfZPMKdaryRd9NzzpZbWoUPazVtbWOGh6D35qZ3whHrxVS3l3KCetOkbdJHz/FmvQjLQ8xrUW4ObvGeCuKhkt/s8BfoZOAB6VLJzdDPTFWkt/t10kbM6RRxNIzohYqAOuPr/OonZJyY1d2SKVnEHlGfux8n3b/61WXm+b6cn+lQwERwBR07n+dQSSkjr1OaqL5Y2E1djri43MI84HVj60wzNcH0j7AU2BEfdJJnbngdzU5jGzfJ+7j7IOpqFzS1KdkRDMhwnyqOr/4U+Jd7COIZHemjfPwoCRjr2A+ppHuvkMNvwv8AFJ3NO6WrJ1eiLTXIVxDGcgffYdz6VXuHhDQNPCZArkHacErnOP1PP+FRwLtYKK3/AA5NDBqIknt/tUajfsPbHU/TGayqXlFtjXuvQzbabVdV10XNsZPLZgNzLuXGcAHPB7cevauk1SGS3spbaaVpJUV0d2OSTzkmvRPAWl2WrxXGoi0WysI5RKQP4gmd39DXm2r3L3UtzKRgSNIwHpnJrxZz5md1NKxZ+G3jG1022CXFs0pGcy7N233/ADxXvvgOdLjR4ZUGEeZXXPHBiH+NfK/hTXr7TY5Vtbl4Fk4YLjB/wr6b8Ayk+GrQj5mxH7knyVrkq/EejyWpRl3PJ9YlM2tX5QcSXEnH1YmiqgLmV2cBXDtuHTGCaK82W56sPhR9xJJkV4P8dLkyW9tH2N+f0/8A117ZHNXz78a7gvJaDPW9c4/EV6PVHzyPHLn4ga94c1C7stN1CS0t94fEfBzgZ561Z/4W74unjWN9YndM5IIGT+OK5HxFIf7fuvl7j+QplkJbu5hhiiLSSuEUA9STgVv7ODV3FE3d7H1v8D9a1PWtMn1bVruSQ3L7beJ24VFyC31Jz+XvXpWoaZd6hGywSRlGHRmIP8q828PWa+H7O2tlfZHBGsar7AAZrtNN8S+WoBcHtXz1R88m+h9zh4ewpRhHf9TOs9I1DQZoDPZLMnlyRyuihhy2VJPU8Z6j2ryH43WkviPwEQkBmk0yfajrndgHAGPdTn619G2/iOJ8q4DVU1nRdE8TWrwXUI2OQWx8uSOhyK1pzdOSkugq69tGUZdUfnjbSHKjODnoanjYGUua+p/EX7J+g6pqM15p+tXNi0rFjEyK6A+3Q/rXOy/sf3YJFv4mt3BOf3lqR/JzX1FLMKDS5pW+TPjqmWYiL91XXqj5/kOJVOcDFX7TVv7Ji1IKMvPbfZywJBCsy7h+Khh+Ne03n7IXiH5Tb63pkuOgk8xM/kDWC/7LPjh7mSJ305IXcEyG6JXoQDgLnue3eumeMoTjZTRzLBYiL1gzx1ZT5YGeoqNiWIVep4Fe3XH7JniG3i3JrOnSMByp3qPzx/SuA8U/DLVvAl5CdVNvLAxOJLdywJ9OQD+lEMVSrSUIy1ZNTCVqUXOUdEYKrHBEGA+VRgMep+g/rVWZwzebOSAfuoOpqS7uCZDgBnHGOy1XMWDuc7nPrya9GT6I4UurEkkafhsLGOka9B/jSEhB6e1PYrEmW5bsKhRS53t17Csno7dS1r6D1cgg9K7j4YajFpviqG8ltY71EjcmGaRY1ORjq3HeuGkGF4q1aw3F5BPHbRvJLs3BUGTgEZrKavTlF9hx+JM+kbnxlbvFMjWNrpMLQny0huIn37uv3TxnivHraNb/AFO2Cr+5mmwAeeCa84unuY2wwbPcEV6B4Mld9V0GNunmx/zFeE6fItDvjK7Nqz+FMVxqmI5pII5H5VVBwPavXfBkItNJjgBLCKRUBPfEQFW7SxSKTzAADVLwm+bNv+vg/wDoArlbb3OtzbVuh4zMQs0yLyolcA/8CNFO1XEGo3kY4CzyAD/gRorkad2epH4UfZEc5r5/+LreZPaNkcXMrHJ91/xr3GOf3r5s+LXiC1hvoBJdJGRLKdpzyMjjp7V6CV2eCjyjW8Sa/cgdSw/lXT+DPB9+L+y1aNN8dtKJyM8jac9Pwq1D40sYLIPHr0cbqOLceYCOenTHv1pF+KMyKVTW5VU9QJDVz53G0UVG0Zc1z0K/8ZyysJo5M5++pp1l45libkk49683g8W6NdBlnvI7d8ZEnUE+mBWlbPG8KzRyrNA/3ZYzuU1xuhy7o+ip4z2j0Z63Y/EOMbQ0nX3rYT4gRADbKK8SVA+cSgChpWQZ8/GP9qsfYo61iH1R7afiBn/lplfY1oWXjdSPllyeuK+e31aSAnMuR9aYPGLWThvtKrj1bFHsOw/rMep9JH4iYADZyOvNRJ45Ms5djkHpk14Bb/EUaldrFbr5rAfdjy5J/Cu30G01/VdrR6Rc+Uf45AIx9fmIqJU+TcuFSM/hO+1DxdcTQHyGBb0J614l45g8Q+P9ej0+0s5bk243MUwFQt3ZjgDgcZ969Q/4QjWpV4FvasR/HLkfoDWnpNjF4ZtNkkwluW+aQqMKX7n1PYZPYCro4j6vLnirvoRXwqxMfZt2XU8Wg/Z88RCJXeTT4T/caZi36Lj9aydU+CviDTlZlFncEcYilIP6gCvfbzxGuGwelYGoa5vJ5ya7VmeJe9vuOKWUYVLr95826l4S1fSWZrvTp0VTln27lH4jIrKVsDvkV9GXupqkLb8Ed68S+IjQW9550KLHLMeijHTqa9DD42VR2lH7jxcVgY0VzRl95hkluccnpXTfDeK5k8UW8VvcrazOjgSMm8AbSSMd84xXFQamF4dD7la6jwPrjaVr0N9aunmRq+N65AypHT8a9Kcoypya3szyEmpJHsU/hYXMb/2lHYXC/dDpEUI/U1wWhxLa+L7CGLBgiugqlemA3FbFx8RLy8Ty5ltHT/rj/wDXrI0VhN4o0+SPCgzgsqggDnNeDd9T0FGx73FLxWJ4RkzYE/8ATwf/AEEVehn4rG8Hy501T63B/wDQRWHQ0PKvEEv/ABOL/wD6+JOg/wBs0VHrMmdXv2PQzydf940VjsepHZH1wlpe4/49J/xjb/Cvkz4zaFqdxdRsunXbYlcZW3Y9z7UUV6FPSR4ctjzH/hHNW/6Bd7/4Dv8A4Uf8I7q3/QMvP/Ad/wDCiiu0yD/hHNW/6Bd7/wCA7/4VreHIPEWk38QtrK+SKSRRJGbdijDPcEY/HrRRSeq1Gm07o9PubvTooZ1n0fVYruN2iZkido92Tg42Zxx6/jVCLwbrOpwpcL9pMEoyhgtmHH4jIoorinFRimj0qE5VJ8si9afCu7mYfaLe/YH++j/yAretvglA5XOn3Emf+mJ/woorhqTl0Z7VOnDrFHYeFPhYmgXHnJps0Q68RMc/pXd/aNQt12raXDL0GIm4/SiiuJrmd2zvjLlVoqxRvr3USmRaXGfTym/wrm7+HVLl8/YrnBP/ADxb/CiiqjBBKpIoS6VqBBzZXQ/7ZN/hWJe2d/Azn7BdFv8Ari3+FFFbxirnNUqOxzt5Dqc7P5lldRwRqWkcwtwB+FeU+IdN1vxBq0lx/ZV5FFwkUZgb5UHTt17n3Joor28NCPKfMYupKUrMpJ4O1bcA+n3g+lu5/pX1N8Hfgt4X8KalbX9zFf3+rLGcfa4f3KhlxkIF9D3JxRRXo8qSPJnJqx7TqPgPS9ZsXtbrQLe6tpP4HtAR+HHB968o1X9luHStUOq+E/tOmXoVlFtco0tuc+mcsv5n6UUVEoRkrMqMmtUcHr9p8QvCUxjv9HlVM4E0dsXjb6MP5dai8Ey62dUt7B7CcWxHmn/R2zu2DviiivJqQUZNI9GEnKN2cXr2hal/at4F0+6IM7n/AFD92PtRRRXG0eipOyP/2Q==') center top/cover;
+    }
+
+    .profile-info, .content-card, .review-card {
+      padding: 28px;
+    }
+
+    .profile-info h3 {
+      font-size: 1.45rem;
+      margin-bottom: 8px;
+    }
+
+    .badge-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .badge {
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(47, 110, 168, 0.12);
+      color: var(--deep-blue);
+      font-weight: 900;
+      font-size: 0.82rem;
+    }
+
+    .content-card h3 {
+      font-size: 2.2rem;
+      line-height: 1.1;
+      margin-bottom: 18px;
+    }
+
+    .content-card p, .review-card p {
+      color: #46566b;
+      margin-bottom: 16px;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-top: 28px;
+    }
+
+    .stat, .step {
+      background: var(--light-blue);
+      border: 1px solid rgba(47, 110, 168, 0.16);
+      border-radius: 18px;
+      padding: 18px;
+    }
+
+    .stat strong {
+      display: block;
+      font-size: 1.6rem;
+      color: var(--navy);
+    }
+
+    .stat span, .step p, .review-author span {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .dark-section, .contact {
+      background: var(--navy);
+      color: white;
+    }
+
+    .specialty-grid, .reviews-grid, .steps, .award-list {
+      display: grid;
+      gap: 18px;
+    }
+
+    .specialty-grid, .reviews-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .steps {
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    .award-list {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .specialty-card, .contact-card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: var(--radius);
+      padding: 30px;
+      backdrop-filter: blur(10px);
+    }
+
+    .icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 16px;
+      background: rgba(109, 168, 216, 0.18);
+      color: var(--light-blue);
+      display: grid;
+      place-items: center;
+      font-size: 1.45rem;
+      margin-bottom: 18px;
+    }
+
+    .specialty-card h3, .step h3 {
+      margin-bottom: 10px;
+      letter-spacing: -0.03em;
+    }
+
+    .specialty-card p, .score-card p, .cta-band p {
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    .awards-wrap, .contact-grid {
+      display: grid;
+      gap: 30px;
+      align-items: center;
+    }
+
+    .awards-wrap {
+      grid-template-columns: 0.9fr 1.1fr;
+    }
+
+    .contact-grid {
+      grid-template-columns: 0.85fr 1.15fr;
+    }
+
+    .score-card {
+      background: linear-gradient(135deg, var(--navy), #102b49);
+      border-radius: 34px;
+      color: white;
+      padding: 42px;
+      box-shadow: var(--shadow);
+    }
+
+    .score-card h3 {
+      font-size: 3rem;
+      margin-bottom: 8px;
+    }
+
+    .award {
+      padding: 22px;
+      border: 1px solid rgba(8, 27, 51, 0.06);
+      font-weight: 900;
+    }
+
+    .award span, .stars {
+      color: var(--royal-blue);
+    }
+
+    .journey {
+      background: white;
+    }
+
+    .step {
+      padding: 28px;
+    }
+
+    .step-number {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: var(--light-blue);
+      display: grid;
+      place-items: center;
+      font-weight: 900;
+      margin-bottom: 18px;
+    }
+
+    .stars {
+      letter-spacing: 2px;
+      margin-bottom: 14px;
+    }
+
+    .review-author {
+      font-weight: 900;
+    }
+
+    .review-author span {
+      display: block;
+      font-weight: 600;
+      font-size: 0.86rem;
+    }
+
+    .cta-band {
+      background:
+        linear-gradient(135deg, rgba(8, 27, 51, 0.95), rgba(16, 41, 71, 0.92)),
+        url('https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1800&q=80') center/cover;
+      color: white;
+      text-align: center;
+      border-radius: 40px;
+      margin: 0 6% 92px;
+      padding: 76px 34px;
+      box-shadow: var(--shadow);
+    }
+
+    .cta-band h2 {
+      font-size: clamp(2.2rem, 5vw, 4.5rem);
+      line-height: 1;
+      margin-bottom: 18px;
+    }
+
+    .cta-band p {
+      max-width: 680px;
+      margin: 0 auto 28px;
+    }
+
+    .contact-card h3 {
+      font-size: 2.1rem;
+      margin-bottom: 14px;
+    }
+
+    .contact-item {
+      padding: 18px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .contact-item strong {
+      color: var(--light-blue);
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    form {
+      display: grid;
+      gap: 14px;
+    }
+
+    input, textarea, select {
+      width: 100%;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(255, 255, 255, 0.09);
+      color: white;
+      padding: 16px 18px;
+      border-radius: 16px;
+      outline: none;
+      font: inherit;
+    }
+
+    input::placeholder, textarea::placeholder {
+      color: rgba(255, 255, 255, 0.52);
+    }
+
+    select option {
+      color: var(--navy);
+    }
+
+    textarea {
+      min-height: 130px;
+      resize: vertical;
+    }
+
+    footer {
+      background: #04101e;
+      color: rgba(255, 255, 255, 0.7);
+      padding: 26px 6%;
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+      font-size: 0.9rem;
+    }
+
+    .toast {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      background: var(--navy);
+      color: white;
+      padding: 16px 20px;
+      border-radius: 16px;
+      box-shadow: var(--shadow);
+      transform: translateY(120px);
+      opacity: 0;
+      transition: 0.25s ease;
+      z-index: 2000;
+    }
+
+    .toast.show {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    @media (max-width: 980px) {
+      .hero, .about-grid, .awards-wrap, .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .specialty-grid, .reviews-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .steps, .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 760px) {
+      .top-bar {
+        display: none;
+      }
+
+      .menu-btn {
+        display: inline-flex;
+      }
+
+      .nav-links {
+        position: absolute;
+        top: 84px;
+        left: 6%;
+        right: 6%;
+        background: white;
+        color: var(--navy);
+        border-radius: 22px;
+        box-shadow: var(--shadow);
+        padding: 22px;
+        flex-direction: column;
+        align-items: stretch;
+        display: none;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .nav-links .btn {
+        width: 100%;
+      }
+
+      .hero {
+        min-height: auto;
+        grid-template-columns: 1fr;
+        padding: 70px 6%;
+      }
+
+      .trust-row, .specialty-grid, .reviews-grid, .steps, .stats-grid, .award-list {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 68px 6%;
+      }
+
+      .hero-card, .content-card, .score-card {
+        padding: 26px;
+      }
+
+      .cta-band {
+        margin: 0 4% 68px;
+        border-radius: 28px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-bar">
+    <span>General Surgery • Endocrine Surgery • Palmdale, CA</span>
+    <span>Affiliated with Palmdale Regional Medical Center & Antelope Valley Hospital</span>
+  </div>
+
+  <nav class="navbar">
+    <a href="#home" class="brand" aria-label="Dr. Emery L. Chen home">
+      <div class="brand-mark">EC</div>
+      <div>
+        Dr. Emery L. Chen
+        <small>General Surgeon</small>
+      </div>
+    </a>
+
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="navLinks">Menu</button>
+
+    <div class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#expertise">Expertise</a>
+      <a href="#experience">Patient Experience</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact" class="btn btn-primary">Request Consultation</a>
+    </div>
+  </nav>
+
+  <header class="hero" id="home">
+    <div class="hero-copy">
+      <div class="eyebrow">Precision Surgery • Compassionate Care</div>
+      <h1>Advanced surgical care with a <span>human touch.</span></h1>
+      <p>Dr. Emery L. Chen, M.D. is a highly recommended general surgeon in Palmdale, California, known for clear explanations, attentive bedside manner, and more than 20 years of surgical experience.</p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-primary">Request a Consultation</a>
+        <a href="#journey" class="btn btn-outline">Start Your Patient Journey</a>
+        <a href="tel:+16619426565" class="btn btn-outline">Call (661) 942-6565</a>
+      </div>
+      <div class="trust-row">
+        <div class="trust-pill"><strong>20+ Years</strong>In Practice</div>
+        <div class="trust-pill"><strong>5/5</strong>Patient Experience</div>
+        <div class="trust-pill"><strong>37</strong>Reviews Total</div>
+      </div>
+    </div>
+
+    <aside class="hero-card">
+      <div class="rating">★★★★★ <span>Excellent</span></div>
+      <h3>Patients describe Dr. Chen as kind, clear, and highly skilled.</h3>
+      <p>“He was the best and nicest doctor I've met. Explains everything well, makes you feel comfortable.”</p>
+      <div class="doctor-signature">
+        <div class="avatar">EC</div>
+        <div>
+          <strong>Dr. Emery L. Chen, M.D.</strong><br />
+          <span style="color: rgba(255,255,255,.68);">Co-owner, Elite Robotic Surgery Center</span>
+        </div>
+      </div>
+    </aside>
+  </header>
+
+  <section id="about">
+    <div class="section-header">
+      <div class="eyebrow" style="color: var(--royal-blue);">Meet Dr. Chen</div>
+      <h2>A trusted surgeon serving the Antelope Valley.</h2>
+      <p>Built around surgical precision, patient comfort, and honest communication from consultation through recovery.</p>
+    </div>
+
+    <div class="about-grid">
+      <div class="profile-card">
+        <div class="profile-visual" role="img" aria-label="Photo of Dr. Emery L. Chen"></div>
+        <div class="profile-info">
+          <h3>Dr. Emery L. Chen, M.D.</h3>
+          <p>General Surgeon • Palmdale, California</p>
+          <div class="badge-list">
+            <span class="badge">General Surgery</span>
+            <span class="badge">Endocrine</span>
+            <span class="badge">Colon Surgery</span>
+            <span class="badge">Gallbladder</span>
+            <span class="badge">Hernia Care</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="content-card">
+        <h3>Experienced, meticulous, and patient-first.</h3>
+        <p>Dr. Chen received his medical degree from New York Medical College and has been in practice for more than two decades. He is affiliated with multiple hospitals in the Palmdale area, including Palmdale Regional Medical Center and Antelope Valley Hospital.</p>
+        <p>As co-owner of Elite Robotic Surgery Center, Dr. Chen brings together modern surgical technology and a calm, reassuring patient experience. Patients consistently mention his kindness, clear explanations, thorough exams, and ability to make difficult moments feel manageable.</p>
+        <div class="stats-grid">
+          <div class="stat"><strong>NYMC</strong><span>Medical Degree</span></div>
+          <div class="stat"><strong>CA</strong><span>Palmdale Surgeon</span></div>
+          <div class="stat"><strong>5★</strong><span>Top Reviews</span></div>
+          <div class="stat"><strong>ER</strong><span>Elite Robotic</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="dark-section" id="expertise">
+    <div class="section-header center">
+      <div class="eyebrow">Surgical Expertise</div>
+      <h2>Focused care for complex surgical needs.</h2>
+      <p style="color: rgba(255,255,255,.72);">General surgeons repair or remove tissue affected by disease or damage, often focusing on organs in the abdominal cavity including the stomach and colon.</p>
+    </div>
+
+    <div class="specialty-grid">
+      <div class="specialty-card">
+        <div class="icon">✦</div>
+        <h3>General Surgery</h3>
+        <p>Comprehensive surgical evaluation and treatment with attention to safety, recovery, and long-term patient outcomes.</p>
+      </div>
+      <div class="specialty-card">
+        <div class="icon">◈</div>
+        <h3>Endocrine Surgery</h3>
+        <p>Specialized care for endocrine-related surgical concerns, including thyroid issues referenced by grateful patients.</p>
+      </div>
+      <div class="specialty-card">
+        <div class="icon">◎</div>
+        <h3>Abdominal Procedures</h3>
+        <p>Expertise in conditions and procedures involving the abdomen, including colon removal, gallbladder surgery, and hernia care.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="awards-wrap">
+      <div class="score-card">
+        <div class="eyebrow">Patient Experience</div>
+        <h3>Excellent</h3>
+        <p>Updated April 23, 2026: Overall patient experience rating of 5/5, based on Press Ganey patient review aggregation across major patient experience categories.</p>
+      </div>
+      <div class="award-list">
+        <div class="award"><span>★</span> Patients' Top Choice</div>
+        <div class="award"><span>★</span> Patients Recommend</div>
+        <div class="award"><span>★</span> Makes Time For Patients</div>
+        <div class="award"><span>★</span> Listens Attentively</div>
+        <div class="award"><span>★</span> Performs Thorough Exams</div>
+        <div class="award"><span>★</span> Great Bedside Manner</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="journey" id="journey">
+    <div class="section-header center">
+      <div class="eyebrow" style="color: var(--royal-blue);">Patient Journey</div>
+      <h2>From first questions to confident recovery.</h2>
+      <p>A high-converting patient flow designed to make visitors feel informed, supported, and ready to reach out.</p>
+    </div>
+
+    <div class="steps">
+      <div class="step">
+        <div class="step-number">1</div>
+        <h3>Request Information</h3>
+        <p>Patients share their condition, referral details, and preferred contact method.</p>
+      </div>
+      <div class="step">
+        <div class="step-number">2</div>
+        <h3>Consultation</h3>
+        <p>Dr. Chen reviews symptoms, answers questions, and explains possible treatment options.</p>
+      </div>
+      <div class="step">
+        <div class="step-number">3</div>
+        <h3>Clear Scheduling</h3>
+        <p>The office helps coordinate next steps, insurance, and surgery planning when needed.</p>
+      </div>
+      <div class="step">
+        <div class="step-number">4</div>
+        <h3>Recovery Support</h3>
+        <p>Patients receive follow-up guidance with responsive care after their procedure.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="section-header center">
+      <div class="eyebrow" style="color: var(--royal-blue);">Patient Reviews</div>
+      <h2>Trusted across Yelp and Healthgrades.</h2>
+      <p>Real patient feedback highlights Dr. Chen’s compassion, clear communication, efficient scheduling, and strong surgical outcomes.</p>
+    </div>
+
+    <div class="section-header" style="margin-bottom: 24px;">
+      <div class="eyebrow" style="color: var(--royal-blue);">Yelp Reviews</div>
+      <h2 style="font-size: clamp(1.9rem, 3vw, 3rem);">Top Yelp patient testimonials</h2>
+    </div>
+
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>“He was the best and nicest doctor I've met. Explains everything well, makes you feel comfortable. Office is clean and friendly people.”</p>
+        <div class="review-author">Shannon C.<span>Yelp • San Francisco, CA • Oct 25, 2023</span></div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>“He’s always polite and kind. I will recommend him to anyone who needs help with thyroid issues and surgery.”</p>
+        <div class="review-author">Teresa C.<span>Yelp • California • Mar 30, 2022</span></div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>“Dr. Chen is just an amazing surgeon and man. He is kind with a great personality. I will refer him to everyone!”</p>
+        <div class="review-author">Anthony G.<span>Yelp • Valencia, CA • Nov 23, 2018</span></div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>“The whole consultation and surgery scheduling process was fast and efficient. He answered all our questions and explained the surgery and recovery process.”</p>
+        <div class="review-author">Amanda V.<span>Yelp • Palmdale, CA • Aug 29, 2017</span></div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>“He is a very caring and compassionate man as well as being a fantastic surgeon. We couldn't have asked for better care.”</p>
+        <div class="review-author">Brenda R.<span>Yelp • Lancaster, CA • Sep 8, 2013</span></div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>“The communication skills of the office are top notch. They made this experience easy and put my mind at ease.”</p>
+        <div class="review-author">Patient Review<span>Yelp • 5-star feedback</span></div>
+      </div>
+    </div>
+
+    <div class="section-header" style="margin-top: 70px; margin-bottom: 24px;">
+      <div class="eyebrow" style="color: var(--royal-blue);">Healthgrades Reviews</div>
+      <h2 style="font-size: clamp(1.9rem, 3vw, 3rem);">Highly recommended by Healthgrades patients</h2>
+    </div>
+
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>“I wasn’t just any other patient. They cared and walked me step by step for my pre-op. I will and would recommend Dr. Chen’s office for everyone I know!”</p>
+        <div class="review-author">Carolina<span>Healthgrades • Aug 22, 2020</span></div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>“Dr. Chen is an amazing doctor and the staff at his facilities are very helpful and kind. He has a calm and pleasant demeanor that put me at ease immediately.”</p>
+        <div class="review-author">Quartz Hill Patient<span>Healthgrades • Feb 27, 2018</span></div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>“I had an excellent experience with Dr. Chen and his office staff. I had to have an emergent surgery and I was totally happy throughout my whole experience.”</p>
+        <div class="review-author">Carolyn<span>Healthgrades • Palmdale, CA • Apr 11, 2017</span></div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>“Very sincere doctor. He made me feel very at ease and has a good sense of humor to help loosen your nerves. Definitely recommend him.”</p>
+        <div class="review-author">Patient Review<span>Healthgrades • 5-star feedback</span></div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>“What went well: office environment, appointment scheduling, listened and answered questions, explained conditions well, staff friendliness, and trusted provider decisions.”</p>
+        <div class="review-author">Patient Experience Notes<span>Healthgrades • Reported patient feedback</span></div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>“Patients consistently mention that appointments were not rushed, questions were answered, and Dr. Chen’s team helped make stressful procedures feel easier.”</p>
+        <div class="review-author">Review Summary<span>Healthgrades • Patient feedback themes</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="cta-band">
+    <h2>Ready to feel informed before surgery?</h2>
+    <p>Request information from Dr. Emery L. Chen’s office and take the first step toward expert, compassionate surgical care in Palmdale.</p>
+    <a href="#contact" class="btn btn-primary">Request Information</a>
+  </div>
+
+  <section class="contact" id="contact">
+    <div class="section-header">
+      <div class="eyebrow">Contact</div>
+      <h2>Request information from Dr. Chen’s office.</h2>
+      <p style="color: rgba(255,255,255,.72);">Contact Dr. Emery L. Chen’s office directly to request a consultation, discuss referrals, or learn more about surgical treatment options.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>Office Information</h3>
+        <div class="contact-item">
+          <strong>Address</strong>
+          38920 Trade Center Dr., Palmdale, CA 93551
+        </div>
+        <div class="contact-item">
+          <strong>Phone</strong>
+          <a href="tel:+16619426565" style="color: white;">(661) 942-6565</a>
+        </div>
+        <div class="contact-item">
+          <strong>Affiliations</strong>
+          Palmdale Regional Medical Center<br />Antelope Valley Hospital
+        </div>
+        <div class="contact-item">
+          <strong>Insurance</strong>
+          Accepts Medicare, Cigna, United Healthcare, and other plans.
+        </div>
+        <div class="contact-item">
+          <strong>Elite Robotic Surgery Center</strong>
+          Co-owner and surgical care leader
+        </div>
+        <div class="contact-item">
+          <strong>Professional Profiles</strong>
+          <a href="https://www.linkedin.com/in/emery-chen-md-facs-77603b53/" target="_blank" rel="noopener noreferrer" style="color: var(--light-blue); display: block; margin-bottom: 8px;">LinkedIn Profile</a>
+          <a href="https://health.usnews.com/doctors/emery-chen-633051" target="_blank" rel="noopener noreferrer" style="color: var(--light-blue);">U.S. News Health Profile</a>
+        </div>
+      </div>
+
+      <div class="contact-card">
+        <form id="leadForm">
+          <input type="text" placeholder="Full name" required />
+          <input type="tel" placeholder="Phone number" required />
+          <input type="email" placeholder="Email address" />
+          <select required>
+            <option value="">What can we help with?</option>
+            <option>Hernia consultation</option>
+            <option>Gallbladder surgery</option>
+            <option>Thyroid / endocrine surgery</option>
+            <option>Colon / abdominal surgery</option>
+            <option>General surgical consultation</option>
+          </select>
+          <textarea placeholder="Briefly describe your concern or referral details"></textarea>
+          <button type="submit" class="btn btn-primary">Submit Request</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 Dr. Emery L. Chen, M.D. All rights reserved.</span>
+    <span>This website is for informational purposes and does not replace medical advice.</span>
+  </footer>
+
+  <div class="toast" id="toast">Thank you. Your request has been prepared.</div>
+
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const navLinks = document.getElementById('navLinks');
+    const leadForm = document.getElementById('leadForm');
+    const toast = document.getElementById('toast');
+
+    if (menuBtn && navLinks) {
+      menuBtn.addEventListener('click', () => {
+        const isActive = navLinks.classList.toggle('active');
+        menuBtn.textContent = isActive ? 'Close' : 'Menu';
+        menuBtn.setAttribute('aria-expanded', String(isActive));
+      });
+
+      document.querySelectorAll('.nav-links a').forEach(link => {
+        link.addEventListener('click', () => {
+          navLinks.classList.remove('active');
+          menuBtn.textContent = 'Menu';
+          menuBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+    }
+
+    if (leadForm && toast) {
+      leadForm.addEventListener('submit', event => {
+        event.preventDefault();
+        toast.classList.add('show');
+        leadForm.reset();
+
+        setTimeout(() => {
+          toast.classList.remove('show');
+        }, 3200);
+      });
+    }
+  </script>
+</body>
+</html>
